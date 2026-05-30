@@ -12,5 +12,18 @@ public class Driver {
             System.out.println("1 is a root of s");
         else
             System.out.println("1 is not a root of s");
+        double[] c1 = {2, 3};
+            int[] e1 = {1, 2};
+            Polynomial p2 = new Polynomial(c1, e1);
+            
+            double[] c2 = {4, 5};
+            int[] e2 = {1, 3};
+            Polynomial p3 = new Polynomial(c2, e2);
+            
+            Polynomial product = p2.multiply(p3);
+            product.saveToFile("product.txt");
+            Polynomial sum = p2.add(p3);
+            sum.saveToFile("sum.txt");
+            echo "// test" >> Polynomial.java
     }
 }
